@@ -10,7 +10,7 @@
 
 | # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
 |---|---|---|---|---|---|---|
-| 1 | 文型と語順 | [教材](../curriculum/01-junior-review/01-sentence-basics.md) | 未 | 0 | - | 初回テスト生成済み |
+| 1 | 文型と語順 | [教材](../curriculum/01-junior-review/01-sentence-basics.md) | 済 | 1 | 10/13 (77%) | 命令文/疑問詞主語/there構文の単複で失点 |
 | 2 | 時制基礎 | [教材](../curriculum/01-junior-review/02-tenses-basics.md) | 未 | 0 | - | |
 | 3 | 助動詞 | [教材](../curriculum/01-junior-review/03-modal-verbs.md) | 未 | 0 | - | |
 | 4 | 不定詞・動名詞 | [教材](../curriculum/01-junior-review/04-infinitive-gerund.md) | 未 | 0 | - | |
@@ -53,6 +53,7 @@
 
 | 日付 | ファイル | 種別 | スコア | 所要時間 | 一言 |
 |---|---|---|---|---|---|
+| 2026-07-11 | [2026-07-11_sentence-basics](../tests/section/2026-07-11_sentence-basics.md) | section / 文型と語順 | 10/13 (77%) | 未記入 | 命令文=原形、疑問詞主語のdo不要、there構文の単複が課題 |
 
 ## 模試スコア推定の推移
 
