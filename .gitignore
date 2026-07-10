@@ -1,2 +1,6 @@
 *.zip
 .DS_Store
+
+# Obsidian(個人設定・ワークスペース状態はコミットしない)
+.obsidian/
+.trash/
