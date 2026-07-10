@@ -61,10 +61,19 @@
 
 ## ■TOEICではこう出る
 
-- **rise vs raise / lie vs lay** ★★★: 空所の後ろに目的語(名詞)があるか。目的語ありなら他動詞 raise/lay、なしなら自動詞 rise/lie。`Sales ___ by 10%`(目的語なし→rose)。
-- **say vs tell** ★★★: 直後に人が来れば tell、that節や内容なら say。`The notice ___ employees to ...`(人+to→tell)。
-- **他動詞 + 余分な前置詞のワナ**: `discuss ___ the issue` の空所に about を入れさせる。discuss/mention/attend/reach は前置詞不要が正解。
-- **使役の原形**: `have the staff ___ the report`(prepare、to prepareではない)。受動態 `be made to do` では to が戻る点も出る。
+- **rise vs raise / lie vs lay** ★★★
+    - 空所の後ろに目的語(名詞)があるか。
+    - 目的語ありなら他動詞 raise/lay、なしなら自動詞 rise/lie。
+    - `Sales ___ by 10%`(目的語なし→rose)。
+- **say vs tell** ★★★
+    - 直後に人が来れば tell、that節や内容なら say。
+    - `The notice ___ employees to ...`(人+to→tell)。
+- **他動詞 + 余分な前置詞のワナ**
+    - `discuss ___ the issue` の空所に about を入れさせる。
+    - discuss/mention/attend/reach は前置詞不要が正解。
+- **使役の原形**
+    - `have the staff ___ the report`(prepare、to prepareではない)。
+    - 受動態 `be made to do` では to が戻る点も出る。
 - **be seated / be located / be involved** など「状態を表す受動態」の定型は語彙問題で頻出。
 
 ## ■確認

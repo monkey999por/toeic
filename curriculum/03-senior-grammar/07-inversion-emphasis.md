@@ -61,11 +61,20 @@
 
 ## ■TOEICではこう出る
 
-- **否定語句 文頭 → 倒置** ★★★: 文頭が `Never / Rarely / Seldom / Not only / Hardly` のとき、続く語順は疑問文型。空所に `have I / did the company` のような倒置語順を選ばせる。平叙語順の選択肢がひっかけ。
-- **Only + 句 の倒置**: `Only after ... ___ she realize` の空所に did。倒置を見落とした did なし(realized)がワナ。
-- **強調構文の that**: `It was the manager ___ approved the budget` の空所は who/that。関係代名詞・接続詞との識別で出る。
-- **so / neither の応答倒置**: 「〜もそうだ」の `so + 助動詞 + S` の語順(so was he、so did they)を問う。
-- **代不定詞 to**: 動詞の繰り返しを避ける `if you want to` の to 単独残しが語法問題で出る。
+- **否定語句 文頭 → 倒置** ★★★
+    - 文頭が `Never / Rarely / Seldom / Not only / Hardly` のとき、続く語順は疑問文型。
+    - 空所に `have I / did the company` のような倒置語順を選ばせる。
+    - 平叙語順の選択肢がひっかけ。
+- **Only + 句 の倒置**
+    - `Only after ... ___ she realize` の空所に did。
+    - 倒置を見落とした did なし(realized)がワナ。
+- **強調構文の that**
+    - `It was the manager ___ approved the budget` の空所は who/that。
+    - 関係代名詞・接続詞との識別で出る。
+- **so / neither の応答倒置**
+    - 「〜もそうだ」の `so + 助動詞 + S` の語順(so was he、so did they)を問う。
+- **代不定詞 to**
+    - 動詞の繰り返しを避ける `if you want to` の to 単独残しが語法問題で出る。
 
 ## ■確認
 

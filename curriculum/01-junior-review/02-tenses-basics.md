@@ -41,14 +41,21 @@
 
 ## ■TOEICではこう出る
 
-- **時のキーワードで時制を確定**: `Last quarter, sales ------ significantly.` → increased(過去)。currently/now→進行形、every day/usually→現在形、already→完了、tomorrow/next→未来。
-- **主語と動詞の一致(数)**: 主語と動詞の間に修飾語(前置詞句・関係詞節)を挟んで、本当の主語を見えにくくする。`The list of attendees ------ ready.` 主語は list(単数)→ is。
-  - 〇: **The box of samples was delivered.**(主語は box)
-  - ✕: The box of samples were delivered.
-- **現在形で未来を表す時・条件の副詞節**: `when / if / before / as soon as` の節の中は、未来のことでも現在形。
-  - 〇: **I will call you when the package arrives.**
-  - ✕: ... when the package will arrive.
-- **状態動詞の進行形ダミー**: `The contract ------ three clauses.` contains が正解。is containing を混ぜる。
+- **時のキーワードで時制を確定**
+    - `Last quarter, sales ------ significantly.` → increased(過去)。
+    - currently/now→進行形、every day/usually→現在形、already→完了、tomorrow/next→未来。
+- **主語と動詞の一致(数)**
+    - 主語と動詞の間に修飾語(前置詞句・関係詞節)を挟んで、本当の主語を見えにくくする。
+    - `The list of attendees ------ ready.` 主語は list(単数)→ is。
+    - 〇: **The box of samples was delivered.**(主語は box)
+    - ✕: The box of samples were delivered.
+- **現在形で未来を表す時・条件の副詞節**
+    - `when / if / before / as soon as` の節の中は、未来のことでも現在形。
+    - 〇: **I will call you when the package arrives.**
+    - ✕: ... when the package will arrive.
+- **状態動詞の進行形ダミー**
+    - `The contract ------ three clauses.` contains が正解。
+    - is containing を混ぜる。
 
 ## ■確認
 

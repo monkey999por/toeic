@@ -44,12 +44,22 @@
 
 ## ■TOEICではこう出る
 
-- **than があれば比較級**: `The report is more ------ than the previous one.` → detailed(比較級文脈)。文中の than / any other を見たら比較級を選ぶ合図。
-- **最上級 the + -est**: 最上級には the を付ける。`This is ------ efficient method.` の後ろに of all → the most。
-- **as ~ as の穴**: `Our service is as ------ as our competitors'.` → 原級(reliable)。比較級 more reliable を混ぜる。
-- **like と unlike(前置詞)**: 文頭の `Like / Unlike ~,`(〜と同様に/違って)は前置詞で名詞が続く。接続詞 as と取り違えさせる。
-  - **Unlike the old model, the new one is portable.**
-- **比較級の強調語**: 空所+比較級で very を選ばせる罠。正解は much/even/far。
+- **than があれば比較級**
+    - `The report is more ------ than the previous one.` → detailed(比較級文脈)。
+    - 文中の than / any other を見たら比較級を選ぶ合図。
+- **最上級 the + -est**
+    - 最上級には the を付ける。
+    - `This is ------ efficient method.` の後ろに of all → the most。
+- **as ~ as の穴**
+    - `Our service is as ------ as our competitors'.` → 原級(reliable)。
+    - 比較級 more reliable を混ぜる。
+- **like と unlike(前置詞)**
+    - 文頭の `Like / Unlike ~,`(〜と同様に/違って)は前置詞で名詞が続く。
+    - 接続詞 as と取り違えさせる。
+    - **Unlike the old model, the new one is portable.**
+- **比較級の強調語**
+    - 空所+比較級で very を選ばせる罠。
+    - 正解は much/even/far。
 
 ## ■確認
 

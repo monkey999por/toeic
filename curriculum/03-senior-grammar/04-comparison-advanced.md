@@ -54,11 +54,21 @@
 
 ## ■TOEICではこう出る
 
-- **比較級の強調語** ★★★: `___ more efficient` の空所に very(誤)/ much(正)。比較級には much/far/even、原級には very、という切り分け。
-- **the 比較級 the 比較級**: 文頭 `The more ...,` を見たら後半も the + 比較級。カンマ後の語順(the higher your salary will be)を問う。
-- **as ~ as の間は原級**: `as ___ as possible` の空所は比較級 sooner ではなく原級 soon。as と as に挟まれたら必ず原級。
-- **than の相棒**: 文中に than があれば空所は比較級。as があれば原級。この対応で品詞・語形問題を即決できる。
-- **any other + 単数**: 最上級言い換えの `than any other ___` は複数ではなく単数名詞。
+- **比較級の強調語** ★★★
+    - `___ more efficient` の空所に very(誤)/ much(正)。
+    - 比較級には much/far/even、原級には very、という切り分け。
+- **the 比較級 the 比較級**
+    - 文頭 `The more ...,` を見たら後半も the + 比較級。
+    - カンマ後の語順(the higher your salary will be)を問う。
+- **as ~ as の間は原級**
+    - `as ___ as possible` の空所は比較級 sooner ではなく原級 soon。
+    - as と as に挟まれたら必ず原級。
+- **than の相棒**
+    - 文中に than があれば空所は比較級。
+    - as があれば原級。
+    - この対応で品詞・語形問題を即決できる。
+- **any other + 単数**
+    - 最上級言い換えの `than any other ___` は複数ではなく単数名詞。
 
 ## ■確認
 

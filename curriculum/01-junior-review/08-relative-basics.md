@@ -46,11 +46,21 @@
 
 ## ■TOEICではこう出る
 
-- **who/which/that の選択**: 先行詞が人→who、物→which、どちらもthat可。`The applicant ------ submitted the form ...` → who。先行詞の種類を先に確認。
-- **主格 vs 目的格を後ろの形で判定**: 空所の直後が動詞なら主格、S+Vなら目的格。`The project ------ we started ...`(後ろにwe started)→ which/that(目的格)。
-- **関係詞 vs 分詞**: `The man ------ at the desk is my boss.` 後ろに動詞がなく be が要る位置→ sitting(分詞)。who sitting のような重複を混ぜる。
-- **間接疑問の語順**: `Could you tell me how ------ ?` の後ろは平叙文の語順(how the system works)。疑問文語順(how does it work)を選ばせる罠。
-- **whose(所有)**: `the company ------ headquarters are in Osaka` → whose。
+- **who/which/that の選択**
+    - 先行詞が人→who、物→which、どちらもthat可。
+    - `The applicant ------ submitted the form ...` → who。
+    - 先行詞の種類を先に確認。
+- **主格 vs 目的格を後ろの形で判定**
+    - 空所の直後が動詞なら主格、S+Vなら目的格。
+    - `The project ------ we started ...`(後ろにwe started)→ which/that(目的格)。
+- **関係詞 vs 分詞**
+    - `The man ------ at the desk is my boss.` 後ろに動詞がなく be が要る位置→ sitting(分詞)。
+    - who sitting のような重複を混ぜる。
+- **間接疑問の語順**
+    - `Could you tell me how ------ ?` の後ろは平叙文の語順(how the system works)。
+    - 疑問文語順(how does it work)を選ばせる罠。
+- **whose(所有)**
+    - `the company ------ headquarters are in Osaka` → whose。
 
 ## ■確認
 

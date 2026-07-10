@@ -64,11 +64,21 @@
 
 ## ■TOEICではこう出る
 
-- **which vs 関係副詞(where/when)の選択** ★★★: 空所の後ろの節を見て、名詞の欠け(主語・目的語がない)があれば which/who、完成した文なら where/when。`✕: the office which we work` → 節が完成しているので `〇: where we work`(または in which)。
-- **what vs which**: 前に先行詞(名詞)があるか。先行詞なしで「〜こと」なら what。空所が文頭の主語カタマリを作るなら what が濃厚。
-- **前置詞 + which**: 選択肢に `in which / on which / at which` が並ぶ型。先行詞と節内の動詞・熟語から適切な前置詞を選ぶ(depend on → on which など)。
-- **whom のひっかけ**: 前置詞の直後や他動詞の目的語が欠けている位置は who ではなく whom が正解になりやすい。
-- **カンマの有無**: 直前にカンマがあれば that は選べない。非制限=which/who。
+- **which vs 関係副詞(where/when)の選択** ★★★
+    - 空所の後ろの節を見て、名詞の欠け(主語・目的語がない)があれば which/who、完成した文なら where/when。
+    - `✕: the office which we work` → 節が完成しているので `〇: where we work`(または in which)。
+- **what vs which**
+    - 前に先行詞(名詞)があるか。
+    - 先行詞なしで「〜こと」なら what。
+    - 空所が文頭の主語カタマリを作るなら what が濃厚。
+- **前置詞 + which**
+    - 選択肢に `in which / on which / at which` が並ぶ型。
+    - 先行詞と節内の動詞・熟語から適切な前置詞を選ぶ(depend on → on which など)。
+- **whom のひっかけ**
+    - 前置詞の直後や他動詞の目的語が欠けている位置は who ではなく whom が正解になりやすい。
+- **カンマの有無**
+    - 直前にカンマがあれば that は選べない。
+    - 非制限=which/who。
 
 ## ■確認
 

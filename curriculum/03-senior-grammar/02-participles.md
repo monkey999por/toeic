@@ -51,10 +51,20 @@
 
 ## ■TOEICではこう出る
 
-- **-ing vs -ed の選択** ★★★: 空所が修飾する名詞と能動/受動の関係を見る。`the ___ results`(surprising/surprised)→ 結果は「驚かせる」側なので surprising。人が主語で「感じている」なら -ed。
-- **感情形容詞 + 名詞**: `a ___ customer`(satisfied)、`a ___ experience`(satisfying)。名詞が人か物かで即決できる。
-- **分詞構文の主語一致**: 文頭の `___ing/___ed ...,` は主節の主語が意味上の主語。`Approved by the board, the plan ...` は plan が approved される関係。主語が合わない選択肢(懸垂分詞)はひっかけ。
-- **文頭の分詞 vs 接続詞**: 空所直後にSVの完全文が続くなら接続詞、分詞句(SVなし)なら分詞。品詞問題として出る。
+- **-ing vs -ed の選択** ★★★
+    - 空所が修飾する名詞と能動/受動の関係を見る。
+    - `the ___ results`(surprising/surprised)→ 結果は「驚かせる」側なので surprising。
+    - 人が主語で「感じている」なら -ed。
+- **感情形容詞 + 名詞**
+    - `a ___ customer`(satisfied)、`a ___ experience`(satisfying)。
+    - 名詞が人か物かで即決できる。
+- **分詞構文の主語一致**
+    - 文頭の `___ing/___ed ...,` は主節の主語が意味上の主語。
+    - `Approved by the board, the plan ...` は plan が approved される関係。
+    - 主語が合わない選択肢(懸垂分詞)はひっかけ。
+- **文頭の分詞 vs 接続詞**
+    - 空所直後にSVの完全文が続くなら接続詞、分詞句(SVなし)なら分詞。
+    - 品詞問題として出る。
 - **attached / enclosed / following** などメール定型語は過去分詞で名詞を前置修飾する頻出パターン。
 
 ## ■確認

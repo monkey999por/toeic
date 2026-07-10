@@ -40,12 +40,23 @@ to が前置詞のときも -ing(原形不定詞ではない)。ここが最頻�
 
 ## ■TOEICではこう出る
 
-- **前置詞 to の判別**: `be committed to / be dedicated to / look forward to / object to` は to が前置詞→ -ing。`We are committed to ------ quality.` → improving。improve/to improve を混ぜる。
-- **動詞ごとの語法**: `The board agreed ------ the proposal.` → to review。`We finished ------ the report.` → writing。動詞を見て形を決める、暗記が効く。
-- **目的の to不定詞 vs for**: 「〜するために」は `to do` か `in order to do`。for + -ing を選ばせるひっかけ。
-  - 〇: **We hired a consultant to reduce costs.**
-- **形容詞的用法の位置**: 修飾する名詞の後ろに置く。`the best way ------ save money` → to save。
-- **主語の動名詞は単数扱い**: `Managing multiple projects ------ difficult.` → is。
+- **前置詞 to の判別**
+    - `be committed to / be dedicated to / look forward to / object to` は to が前置詞→ -ing。
+    - `We are committed to ------ quality.` → improving。
+    - improve/to improve を混ぜる。
+- **動詞ごとの語法**
+    - `The board agreed ------ the proposal.` → to review。
+    - `We finished ------ the report.` → writing。
+    - 動詞を見て形を決める、暗記が効く。
+- **目的の to不定詞 vs for**
+    - 「〜するために」は `to do` か `in order to do`。
+    - for + -ing を選ばせるひっかけ。
+    - 〇: **We hired a consultant to reduce costs.**
+- **形容詞的用法の位置**
+    - 修飾する名詞の後ろに置く。
+    - `the best way ------ save money` → to save。
+- **主語の動名詞は単数扱い**
+    - `Managing multiple projects ------ difficult.` → is。
 
 ## ■確認
 

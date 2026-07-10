@@ -42,10 +42,18 @@
 
 ## ■TOEICではこう出る
 
-- **Part5の主語の欠落/重複**: `------ will attend the meeting.` のように動詞はあるのに主語が無い→主語になれる名詞・代名詞(Who/Someone/The director)を選ぶ。逆に主語も動詞も揃っている文に、もう1つ動詞を足させる選択肢はダミー。
-- **語順で品詞を判定**: `The company ------ announced the merger.` 空所は主語(company)と動詞(announced)の間→副詞(recently)が正解。名詞や形容詞を選ばせるひっかけが並ぶ。
-- **命令文 vs 平叙文の主語判定**: 文頭が動詞原形で始まる選択肢(Submit / Please note)は「主語不要の命令文」。ここに三単現の s が付いた形(Submits)を混ぜてくる。
-- **否定文との呼応(some/any)**: 否定文中は any(`We don't have any openings.`)。some を選ばせる罠が Part5 頻出。
+- **Part5の主語の欠落/重複**
+    - `------ will attend the meeting.` のように動詞はあるのに主語が無い→主語になれる名詞・代名詞(Who/Someone/The director)を選ぶ。
+    - 逆に主語も動詞も揃っている文に、もう1つ動詞を足させる選択肢はダミー。
+- **語順で品詞を判定**
+    - `The company ------ announced the merger.` 空所は主語(company)と動詞(announced)の間→副詞(recently)が正解。
+    - 名詞や形容詞を選ばせるひっかけが並ぶ。
+- **命令文 vs 平叙文の主語判定**
+    - 文頭が動詞原形で始まる選択肢(Submit / Please note)は「主語不要の命令文」。
+    - ここに三単現の s が付いた形(Submits)を混ぜてくる。
+- **否定文との呼応(some/any)**
+    - 否定文中は any(`We don't have any openings.`)。
+    - some を選ばせる罠が Part5 頻出。
 
 - 〇: **The proposal, which was submitted late, was still accepted.**
 - ✕: The proposal was submitted late, was still accepted.(接続詞なしで動詞が2つ)

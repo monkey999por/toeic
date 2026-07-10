@@ -42,11 +42,20 @@
 
 ## ■TOEICではこう出る
 
-- **be + 空所→過去分詞**: `The documents were ------ to all members.` → distributed。distributing(能動の-ing)を混ぜる。be動詞の直後は原則 p.p.。
-- **態の判断(能動か受動か)**: 空所の後ろに目的語があれば能動、なければ受動を疑う。`The CEO ------ the plan.` → approved(目的語 the plan がある)/ `The plan ------ yesterday.` → was approved。
-- **自動詞に受動態を作らせる罠**: rise/arrive/happen を was risen などにした選択肢はすべて誤り。
-- **群動詞の受動態**: `look after / take care of / deal with` はまとまりで受け身に。`The clients are ------ care of by our team.` → taken。
-- **前置詞とのセット**: `be responsible ------ / be equipped ------` の前置詞を問う語彙問題。
+- **be + 空所→過去分詞**
+    - `The documents were ------ to all members.` → distributed。
+    - distributing(能動の-ing)を混ぜる。
+    - be動詞の直後は原則 p.p.。
+- **態の判断(能動か受動か)**
+    - 空所の後ろに目的語があれば能動、なければ受動を疑う。
+    - `The CEO ------ the plan.` → approved(目的語 the plan がある)/ `The plan ------ yesterday.` → was approved。
+- **自動詞に受動態を作らせる罠**
+    - rise/arrive/happen を was risen などにした選択肢はすべて誤り。
+- **群動詞の受動態**
+    - `look after / take care of / deal with` はまとまりで受け身に。
+    - `The clients are ------ care of by our team.` → taken。
+- **前置詞とのセット**
+    - `be responsible ------ / be equipped ------` の前置詞を問う語彙問題。
 
 ## ■確認
 

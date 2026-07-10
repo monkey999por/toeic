@@ -56,11 +56,24 @@ however / therefore / nevertheless / meanwhile は「意味は接続詞っぽい
 
 ## ■TOEICではこう出る
 
-- **後ろが節か名詞かで一発判別** ★★★: 選択肢に `while / during` や `because / because of` が並ぶ型。空所の後ろにS+Vがあれば接続詞、名詞句なら前置詞。意味は同じなので**形だけ**で決める。
-- **although vs despite** ★★★: 逆接の定番。後ろが文なら although/though/even though、名詞なら despite/in spite of。
-- **because of vs due to vs owing to**: どれも前置詞句で「〜のせいで」。後ろは名詞。because(接続詞・後ろは文)との取り違えを狙う。
-- **接続副詞のワナ**: however/therefore を接続詞のように空所に置かせる。カンマ1つで2文をつなぐ位置には入れない。正解は but/because などの等位・従属接続詞。
-- **by vs until**: 「締切(by)」か「継続(until)」か意味で判断させる型。動詞が状態継続(open, stay)なら until、瞬間動作(submit, finish)なら by。
+- **後ろが節か名詞かで一発判別** ★★★
+    - 選択肢に `while / during` や `because / because of` が並ぶ型。
+    - 空所の後ろにS+Vがあれば接続詞、名詞句なら前置詞。
+    - 意味は同じなので**形だけ**で決める。
+- **although vs despite** ★★★
+    - 逆接の定番。
+    - 後ろが文なら although/though/even though、名詞なら despite/in spite of。
+- **because of vs due to vs owing to**
+    - どれも前置詞句で「〜のせいで」。
+    - 後ろは名詞。
+    - because(接続詞・後ろは文)との取り違えを狙う。
+- **接続副詞のワナ**
+    - however/therefore を接続詞のように空所に置かせる。
+    - カンマ1つで2文をつなぐ位置には入れない。
+    - 正解は but/because などの等位・従属接続詞。
+- **by vs until**
+    - 「締切(by)」か「継続(until)」か意味で判断させる型。
+    - 動詞が状態継続(open, stay)なら until、瞬間動作(submit, finish)なら by。
 
 ## ■確認
 

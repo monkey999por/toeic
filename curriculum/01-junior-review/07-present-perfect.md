@@ -42,11 +42,23 @@
 
 ## ■TOEICではこう出る
 
-- **since / for / over the past ~ があれば完了形**: `Sales ------ steadily since 2021.` → have increased。過去形 increased を混ぜる。since を見たら完了を疑う。
-- **yet / already の位置と意味**: yet は否定文・疑問文で「まだ/もう」、already は肯定文で「すでに」。`Have you finished the report ------?` → yet。
-- **過去 vs 完了の識別**: 文中の時の副詞で判定。`last month → 過去形`、`for the last month → 完了`。ここが最大の分かれ道。
-- **現在完了進行形の継続強調**: `The printer ------ making noise for an hour.` → has been。動作動詞+期間で進行形完了。
-- **have + 空所→過去分詞**: `The manager has ------ the request.` → approved。approve/approving を混ぜる。
+- **since / for / over the past ~ があれば完了形**
+    - `Sales ------ steadily since 2021.` → have increased。
+    - 過去形 increased を混ぜる。
+    - since を見たら完了を疑う。
+- **yet / already の位置と意味**
+    - yet は否定文・疑問文で「まだ/もう」、already は肯定文で「すでに」。
+    - `Have you finished the report ------?` → yet。
+- **過去 vs 完了の識別**
+    - 文中の時の副詞で判定。
+    - `last month → 過去形`、`for the last month → 完了`。
+    - ここが最大の分かれ道。
+- **現在完了進行形の継続強調**
+    - `The printer ------ making noise for an hour.` → has been。
+    - 動作動詞+期間で進行形完了。
+- **have + 空所→過去分詞**
+    - `The manager has ------ the request.` → approved。
+    - approve/approving を混ぜる。
 
 ## ■確認
 
