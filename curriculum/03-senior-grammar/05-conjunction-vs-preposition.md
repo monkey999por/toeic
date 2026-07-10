@@ -1,6 +1,7 @@
 # 接続詞 vs 前置詞
 
 > 位置づけ: 03 高校文法 #5 | 既存ノート: [senior-grammar](../../notes/senior-grammar.md), [prepositions](../../notes/prepositions.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 

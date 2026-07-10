@@ -4,7 +4,7 @@ AIと対話しながらTOEICリーディングを学習するリポジトリ。*
 
 ## 今なにをやればいいか(この順で)
 
-1. **初回だけ**: [docs/how-to-use.md](docs/how-to-use.md) を読む(操作方法の全て)
+1. **初回だけ**: [docs/how-to-use.md](docs/how-to-use.md)(操作方法)と [curriculum/00-glossary.md](curriculum/00-glossary.md)(文法用語の超入門。名詞・形容詞・副詞って何?の状態はまずここ)を読む
 2. [roadmap.md](roadmap.md) で**今週のフェーズ**を確認する
 3. [progress/progress.md](progress/progress.md) で次の「**学習=未**」のセクションを見つける
 4. そのセクションの教材(`curriculum/`)をObsidianで読む → Claude Codeに「**〜のテスト作って**」→ 解答記入 → 「**採点して**」

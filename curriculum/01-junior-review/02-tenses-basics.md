@@ -1,6 +1,7 @@
 # 時制基礎
 
 > 位置づけ: 01 中学英語復習 #2 | 既存ノート: [junior-grammar-1](../../notes/junior-grammar-1.md), [tenses](../../notes/tenses.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 

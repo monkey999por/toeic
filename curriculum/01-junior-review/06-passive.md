@@ -1,6 +1,7 @@
 # 受動態
 
 > 位置づけ: 01 中学英語復習 #6 | 既存ノート: [junior-grammar-2](../../notes/junior-grammar-2.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 

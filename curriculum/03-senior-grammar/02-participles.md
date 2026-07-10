@@ -1,6 +1,7 @@
 # 分詞・分詞構文
 
 > 位置づけ: 03 高校文法 #2 | 既存ノート: [senior-grammar](../../notes/senior-grammar.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 

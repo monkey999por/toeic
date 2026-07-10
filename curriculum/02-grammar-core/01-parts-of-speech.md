@@ -1,6 +1,7 @@
 # 品詞と語尾のパターン
 
 > 位置づけ: 02 文法コア #1 | 既存ノート: [grammar-questions](../../notes/grammar-questions.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 

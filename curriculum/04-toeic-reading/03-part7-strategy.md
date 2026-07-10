@@ -1,6 +1,7 @@
 # Part7 攻略
 
 > 位置づけ: 04 TOEIC Reading #3 | 参考: [試験構成](../../docs/toeic-lr-structure.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 

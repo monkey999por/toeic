@@ -28,6 +28,7 @@
 
 教材は全セクション生成済み。状態(学習済/テスト回数/スコア)は [progress/progress.md](progress/progress.md) で確認。
 
+0. **最初に一度**: [文法用語の超入門](curriculum/00-glossary.md)の最初の2表(品詞・文の要素)を眺める。教材中の用語に詰まったら都度ここに戻る
 1. **W1**: [02 文法コア](curriculum/02-grammar-core/00-overview.md)の教材を `01-parts-of-speech` → `05-articles-countability` の順に「読む→テスト→採点」。並行して [01 中学復習](curriculum/01-junior-review/00-overview.md)は**教材を読まずいきなりテスト**(`01-sentence-basics` → `08-relative-basics` の順)、間違えたときだけ教材とnotesを見る
 2. **W2–3**: [03 高校文法](curriculum/03-senior-grammar/00-overview.md)を `01-relatives` → `07-inversion-emphasis` の順に「読む→テスト→採点」。仮定法(03)は保留中の弱点なので時間をかけてよい
 3. **W4–5**: [04 TOEIC Reading](curriculum/04-toeic-reading/00-overview.md)の `01-part5-strategy` と `02-part6-strategy` を読み、あとは「Part5の模試作って」→採点の反復(週2回)+でる1000

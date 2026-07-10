@@ -1,6 +1,7 @@
 # 文の要素とSVOC
 
 > 位置づけ: 02 文法コア #2 | 既存ノート: [grammar-questions](../../notes/grammar-questions.md)
+> 用語がわからないときは → [文法用語の超入門](../00-glossary.md)
 
 ## ■一言でいうと
 
