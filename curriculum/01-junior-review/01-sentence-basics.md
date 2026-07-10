@@ -1,3 +1,4 @@
+
 # 文型と語順
 
 > 位置づけ: 01 中学英語復習 #1 | 既存ノート: [junior-grammar-1](../../notes/junior-grammar-1.md)
@@ -54,9 +55,9 @@
 - **否定文との呼応(some/any)**
     - 否定文中は any(`We don't have any openings.`)。
     - some を選ばせる罠が Part5 頻出。
-
-- 〇: **The proposal, which was submitted late, was still accepted.**
-- ✕: The proposal was submitted late, was still accepted.(接続詞なしで動詞が2つ)
+- **接続詞なしで動詞は2つ置けない**
+    - 〇: **The proposal, which was submitted late, was still accepted.**
+    - ✕: The proposal was submitted late, was still accepted.(接続詞なしで動詞が2つ)
 
 ## ■確認
 
