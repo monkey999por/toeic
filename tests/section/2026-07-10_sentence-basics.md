@@ -9,7 +9,7 @@ She ( ) a member of the sales team.
 
 (A) am (B) is (C) are (D) be
 
-解答: 
+解答: B
 
 ## Q2
 

@@ -16,6 +16,7 @@
 - ✕: She can attends the seminar.(can attend が正しい)
 
 **基本の意味** ★
+
 | 助動詞 | コアイメージ | 例 |
 |---|---|---|
 | can | できる/ありうる | You **can** park in lot B. |
@@ -25,6 +26,7 @@
 | may/might | 〜かもしれない/してよい | Prices **may** change. |
 
 **代用表現への書き換え** ★★★ TOEIC頻出
+
 | 助動詞 | ≒ 代用表現(客観的) | 過去形 |
 |---|---|---|
 | can | be able to | was/were able to |

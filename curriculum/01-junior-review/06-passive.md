@@ -16,6 +16,7 @@
 - **The building was designed by a famous architect.**(by で動作主を明示)
 
 **時制は be動詞で表す** ★
+
 | 時制 | 形 | 例 |
 |---|---|---|
 | 現在 | am/is/are + p.p. | The office **is cleaned** daily. |

@@ -10,6 +10,7 @@
 ## ■要点
 
 **3つの基本形** ★
+
 | 形 | パターン | 例 |
 |---|---|---|
 | 比較級 | `-er / more ~ + than` | This model is **cheaper than** that one. |

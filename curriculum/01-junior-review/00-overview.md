@@ -6,13 +6,13 @@
 
 ## セクション一覧
 
-| # | セクション | 範囲 | 参照ノート |
-|---|---|---|---|
-| 1 | 文型と語順 | be動詞/一般動詞/疑問文/否定文/命令文/疑問詞 | junior-grammar-1 |
-| 2 | 時制基礎 | 現在/過去/進行形/三単現 | junior-grammar-1, tenses |
-| 3 | 助動詞 | can/will/must/should と基本の書き換え | junior-grammar-2, modal-verbs |
-| 4 | 不定詞・動名詞 | 名詞的/形容詞的/副詞的用法、動名詞との使い分け | junior-grammar-2 |
-| 5 | 比較 | 比較級/最上級/as~as/like | junior-grammar-2 |
-| 6 | 受動態 | `be + 過去分詞`、by | junior-grammar-2 |
-| 7 | 現在完了 | 継続/経験/完了、現在完了進行形 | junior-grammar-2 |
-| 8 | 関係代名詞入門 | 主格/目的格、分詞の形容詞的用法、間接疑問 | junior-grammar-3 |
+| #   | セクション   | 範囲                            | 参照ノート                         |
+| --- | ------- | ----------------------------- | ----------------------------- |
+| 1   | 文型と語順   | be動詞/一般動詞/疑問文/否定文/命令文/疑問詞     | junior-grammar-1              |
+| 2   | 時制基礎    | 現在/過去/進行形/三単現                 | junior-grammar-1, tenses      |
+| 3   | 助動詞     | can/will/must/should と基本の書き換え | junior-grammar-2, modal-verbs |
+| 4   | 不定詞・動名詞 | 名詞的/形容詞的/副詞的用法、動名詞との使い分け      | junior-grammar-2              |
+| 5   | 比較      | 比較級/最上級/as~as/like            | junior-grammar-2              |
+| 6   | 受動態     | `be + 過去分詞`、by                | junior-grammar-2              |
+| 7   | 現在完了    | 継続/経験/完了、現在完了進行形              | junior-grammar-2              |
+| 8   | 関係代名詞入門 | 主格/目的格、分詞の形容詞的用法、間接疑問         | junior-grammar-3              |
