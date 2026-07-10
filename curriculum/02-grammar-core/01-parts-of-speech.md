@@ -29,7 +29,7 @@
 | 動詞 | -fy | notify, simplify | 〃 |
 
 > 注意: `-ly`でも `friendly / costly / timely` は**形容詞**(名詞+ly)。「頻度・様子」でなく「性質」を表すものは形容詞。★【あとで】ひっかけになる
-> 注意: `-al` は `approval / proposal / arrival / renewal` など**名詞**のことも(TOEIC定番のワナ)。`-er` も人とは限らない(printer=機械、larger=比較級)。語尾は9割ヒント、**最後は空所の位置で確定**する
+> 注意: `-al` は `approval / proposal / arrival / renewal` など**名詞**のことも(TOEIC定番のワナ)。`-er/-or` も人とは限らない: `deliver / offer / consider / register / transfer / monitor` は**動詞**、printer は機械、larger は比較級。語尾は9割ヒント、**最後は空所の位置で確定**する
 
 ### 同じ語源の品詞ファミリー(1語で4品詞そろう)
 
