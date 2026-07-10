@@ -1,51 +1,53 @@
 # 学習進捗
 
+- **学習**: `未` → `済`。セクションテストを初めて採点したとき、または「〜を学習済みにして」の申告で `済` になる
+- **テスト回数 / 最新スコア**: gradeスキルが採点のたびに自動更新
+- 8割以上でそのセクションは一旦卒業。あとは弱点タグ(weak-points.md)と模試に任せる
+
 ## セクション進捗
 
-状態: `未着手` → `学習中`(learnで要点まとめ生成 or 学習開始) → `テスト合格`(セクションテストで8割以上)
+### 01 中学英語復習(教材は復習用。いきなりテストでもOK)
 
-### 01 中学英語復習(確認テスト中心)
+| # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
+|---|---|---|---|---|---|---|
+| 1 | 文型と語順 | [教材](../curriculum/01-junior-review/01-sentence-basics.md) | 未 | 0 | - | 初回テスト生成済み |
+| 2 | 時制基礎 | [教材](../curriculum/01-junior-review/02-tenses-basics.md) | 未 | 0 | - | |
+| 3 | 助動詞 | [教材](../curriculum/01-junior-review/03-modal-verbs.md) | 未 | 0 | - | |
+| 4 | 不定詞・動名詞 | [教材](../curriculum/01-junior-review/04-infinitive-gerund.md) | 未 | 0 | - | |
+| 5 | 比較 | [教材](../curriculum/01-junior-review/05-comparison.md) | 未 | 0 | - | |
+| 6 | 受動態 | [教材](../curriculum/01-junior-review/06-passive.md) | 未 | 0 | - | |
+| 7 | 現在完了 | [教材](../curriculum/01-junior-review/07-present-perfect.md) | 未 | 0 | - | |
+| 8 | 関係代名詞入門 | [教材](../curriculum/01-junior-review/08-relative-basics.md) | 未 | 0 | - | |
 
-| セクション | 状態 | メモ |
-|---|---|---|
-| 文型と語順 | 未着手 | |
-| 時制基礎 | 未着手 | |
-| 助動詞 | 未着手 | |
-| 不定詞・動名詞 | 未着手 | |
-| 比較 | 未着手 | |
-| 受動態 | 未着手 | |
-| 現在完了 | 未着手 | |
-| 関係代名詞入門 | 未着手 | |
+### 02 文法コア(Part5直結。教材を読んでからテスト)
 
-### 02 文法コア
-
-| セクション | 状態 | メモ |
-|---|---|---|
-| 品詞と語尾のパターン | 未着手 | |
-| 文の要素とSVOC | 未着手 | |
-| 句と節 | 未着手 | |
-| 主述の一致・単複 | 未着手 | |
-| 可算不可算と冠詞 | 未着手 | |
+| # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
+|---|---|---|---|---|---|---|
+| 1 | 品詞と語尾のパターン | [教材](../curriculum/02-grammar-core/01-parts-of-speech.md) | 未 | 0 | - | ★最優先 |
+| 2 | 文の要素とSVOC | [教材](../curriculum/02-grammar-core/02-svoc.md) | 未 | 0 | - | |
+| 3 | 句と節 | [教材](../curriculum/02-grammar-core/03-phrases-clauses.md) | 未 | 0 | - | |
+| 4 | 主述の一致・単複 | [教材](../curriculum/02-grammar-core/04-agreement.md) | 未 | 0 | - | |
+| 5 | 可算不可算と冠詞 | [教材](../curriculum/02-grammar-core/05-articles-countability.md) | 未 | 0 | - | |
 
 ### 03 高校文法
 
-| セクション | 状態 | メモ |
-|---|---|---|
-| 関係詞 | 未着手 | |
-| 分詞・分詞構文 | 未着手 | |
-| 仮定法 | 未着手 | |
-| 比較応用 | 未着手 | |
-| 接続詞vs前置詞 | 未着手 | |
-| 自動詞・他動詞と語法 | 未着手 | |
-| 倒置・省略(応用) | 未着手 | |
+| # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
+|---|---|---|---|---|---|---|
+| 1 | 関係詞 | [教材](../curriculum/03-senior-grammar/01-relatives.md) | 未 | 0 | - | |
+| 2 | 分詞・分詞構文 | [教材](../curriculum/03-senior-grammar/02-participles.md) | 未 | 0 | - | |
+| 3 | 仮定法 | [教材](../curriculum/03-senior-grammar/03-subjunctive.md) | 未 | 0 | - | ノートで保留中の弱点領域 |
+| 4 | 比較応用 | [教材](../curriculum/03-senior-grammar/04-comparison-advanced.md) | 未 | 0 | - | |
+| 5 | 接続詞vs前置詞 | [教材](../curriculum/03-senior-grammar/05-conjunction-vs-preposition.md) | 未 | 0 | - | Part5頻出 |
+| 6 | 自動詞・他動詞と語法 | [教材](../curriculum/03-senior-grammar/06-verb-usage.md) | 未 | 0 | - | |
+| 7 | 倒置・省略(応用) | [教材](../curriculum/03-senior-grammar/07-inversion-emphasis.md) | 未 | 0 | - | |
 
-### 04 TOEIC Reading
+### 04 TOEIC Reading(攻略法を読んだら模試で回す)
 
-| セクション | 状態 | メモ |
-|---|---|---|
-| Part5タイプ別攻略 | 未着手 | |
-| Part6攻略 | 未着手 | |
-| Part7攻略 | 未着手 | |
+| # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
+|---|---|---|---|---|---|---|
+| 1 | Part5タイプ別攻略 | [教材](../curriculum/04-toeic-reading/01-part5-strategy.md) | 未 | 0 | - | テスト=Part5模試 |
+| 2 | Part6攻略 | [教材](../curriculum/04-toeic-reading/02-part6-strategy.md) | 未 | 0 | - | テスト=Part6模試 |
+| 3 | Part7攻略 | [教材](../curriculum/04-toeic-reading/03-part7-strategy.md) | 未 | 0 | - | テスト=Part7模試 |
 
 ## テスト履歴
 

@@ -24,6 +24,16 @@
 | W6–7 | 8/17–8/30 | Part7+通し模試 | 速読戦略・設問タイプ別。Part5/6/7通し模試で時間配分練習 |
 | W8 | 8/31–9/4 | 総仕上げ | weak-pointsベースの復習テスト(`/review-test`)のみ。**新規学習はしない** |
 
+## 読み進める順番(迷ったらここ)
+
+教材は全セクション生成済み。状態(学習済/テスト回数/スコア)は [progress/progress.md](progress/progress.md) で確認。
+
+1. **W1**: [02 文法コア](curriculum/02-grammar-core/00-overview.md)の教材を `01-parts-of-speech` → `05-articles-countability` の順に「読む→テスト→採点」。並行して [01 中学復習](curriculum/01-junior-review/00-overview.md)は**教材を読まずいきなりテスト**(`01-sentence-basics` → `08-relative-basics` の順)、間違えたときだけ教材とnotesを見る
+2. **W2–3**: [03 高校文法](curriculum/03-senior-grammar/00-overview.md)を `01-relatives` → `07-inversion-emphasis` の順に「読む→テスト→採点」。仮定法(03)は保留中の弱点なので時間をかけてよい
+3. **W4–5**: [04 TOEIC Reading](curriculum/04-toeic-reading/00-overview.md)の `01-part5-strategy` と `02-part6-strategy` を読み、あとは「Part5の模試作って」→採点の反復(週2回)+でる1000
+4. **W6–7**: `03-part7-strategy` を読み、Part7模試→フルセット模試で時間配分の練習
+5. **W8**: 新規学習なし。「弱点復習」だけを回す
+
 ## 学習ステップ(元の学習スケジュールより)
 
 - [ ] 中学英語を復習 (With Claude) → curriculum/01
