@@ -43,7 +43,8 @@
 
 - `as ~ as possible`(できるだけ〜): **Please reply as soon as possible.**(できるだけ早く返信を)
 - `as ~ as 数値`(〜も): **as many as 500 applicants**(500人もの応募者)
-- 倍数表現 `X times as ~ as`: **This warehouse is three times as large as the old one.**(この倉庫は旧倉庫の3倍の広さだ)= three times larger than
+- 倍数表現 `X times as ~ as`: **This warehouse is three times as large as the old one.**(この倉庫は旧倉庫の3倍の広さだ)
+  - `three times larger than` も日常では同じ意味で使われるが、厳密には曖昧さが残る表現。**正確に書くなら as ~ as 形が基本**
 - `not so much A as B`(AというよりむしろB): **It's not so much a problem as a challenge.**(問題というよりむしろ挑戦だ)
 
 ### 最上級の言い換え(比較級・原級で最上級の意味)

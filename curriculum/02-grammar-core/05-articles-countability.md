@@ -47,6 +47,8 @@ TOEIC頻出の**不可算名詞**(複数形にしない・a を付けない):
 | some | 肯定文 | We have **some** questions. |
 | any | 否定文・疑問文 | We don't have **any** questions. |
 
+★例外: 疑問文でも「勧誘・依頼」(Yesの返事を期待している)なら **some**: **Would you like some coffee?** / **Could I have some water?**
+
 ### 量の表現(much / many / few / little)★
 
 | | 可算(複数)につく | 不可算につく |

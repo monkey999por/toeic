@@ -41,8 +41,8 @@
 
 ### 集合名詞・その他
 
-- `a number of + 複数名詞` → **複数**扱い(数が多い):**A number of staff are absent.**
-- `the number of + 複数名詞` → **単数**扱い(数そのもの):**The number of staff is increasing.**
+- `a number of + 複数名詞` → **複数**扱い(数が多い):**A number of employees are absent.**
+- `the number of + 複数名詞` → **単数**扱い(数そのもの):**The number of employees is increasing.**
 - `team / staff / committee` は原則単数扱い(組織を1つと見る):**The team is ready.**
 - `and` でつないだ主語 → 複数:**The manager and the director are here.**
 
