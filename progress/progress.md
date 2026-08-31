@@ -41,6 +41,16 @@
 | 6 | 自動詞・他動詞と語法 | [教材](../curriculum/03-senior-grammar/06-verb-usage.md) | 未 | 0 | - | |
 | 7 | 倒置・省略(応用) | [教材](../curriculum/03-senior-grammar/07-inversion-emphasis.md) | 未 | 0 | - | |
 
+### 05 基礎+α(学校では習わないがTOEIC直結。W4–5に04と並行)
+
+| # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
+|---|---|---|---|---|---|---|
+| 1 | 前置詞のコアイメージ | [教材](../curriculum/05-basics-plus/01-preposition-core-images.md) | 未 | 0 | - | |
+| 2 | 句動詞 | [教材](../curriculum/05-basics-plus/02-phrasal-verbs.md) | 未 | 0 | - | |
+| 3 | 語法・コロケーション | [教材](../curriculum/05-basics-plus/03-collocations.md) | 未 | 0 | - | |
+| 4 | つなぎ言葉・談話標識 | [教材](../curriculum/05-basics-plus/04-discourse-markers.md) | 未 | 0 | - | Part6直結 |
+| 5 | ビジネス文書の定型表現 | [教材](../curriculum/05-basics-plus/05-business-phrases.md) | 未 | 0 | - | Part6/7直結 |
+
 ### 04 TOEIC Reading(攻略法を読んだら模試で回す)
 
 | # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
@@ -49,11 +59,21 @@
 | 2 | Part6攻略 | [教材](../curriculum/04-toeic-reading/02-part6-strategy.md) | 未 | 0 | - | テスト=Part6模試 |
 | 3 | Part7攻略 | [教材](../curriculum/04-toeic-reading/03-part7-strategy.md) | 未 | 0 | - | テスト=Part7模試 |
 
+### 06 高度・ネイティブレベル(試験後・任意。全範囲テスト対象外)
+
+| # | セクション | 教材 | 学習 | テスト回数 | 最新スコア | メモ |
+|---|---|---|---|---|---|---|
+| 1 | 情報構造・強調構文 | [教材](../curriculum/06-advanced-native/01-information-structure.md) | 未 | 0 | - | |
+| 2 | 名詞化・無生物主語 | [教材](../curriculum/06-advanced-native/02-nominalization-inanimate-subject.md) | 未 | 0 | - | |
+| 3 | 冠詞のネイティブ感覚 | [教材](../curriculum/06-advanced-native/03-native-articles.md) | 未 | 0 | - | |
+| 4 | 時制のネイティブ感覚 | [教材](../curriculum/06-advanced-native/04-native-tenses.md) | 未 | 0 | - | |
+
 ## テスト履歴
 
 | 日付 | ファイル | 種別 | スコア | 所要時間 | 一言 |
 |---|---|---|---|---|---|
 | 2026-07-11 | [2026-07-11_sentence-basics](../tests/section/2026-07-11_sentence-basics.md) | section / 文型と語順 | 10/13 (77%) | 未記入 | 命令文=原形、疑問詞主語のdo不要、there構文の単複が課題 |
+| 2026-07-11 | [2026-07-11_review](../tests/section/2026-07-11_review.md) | review / 文型と語順 | 6/10 (60%) | 未記入 | 疑問詞主語で3問とも失点(要重点)。there構文は3問正解で克服中に |
 
 ## 模試スコア推定の推移
 

@@ -11,6 +11,8 @@ AIと対話しながらTOEICリーディングを学習するリポジトリ。*
 
 迷ったらClaude Codeに「**次何やればいい?**」と聞けば、roadmapとprogressを見て提案してくれる。
 
+※ `curriculum/06-advanced-native/` は**試験後の任意学習**。9/5までは progress で 06 の行が「未」のままでよい。
+
 ## ファイルの地図
 
 | 見る頻度 | ファイル | 何があるか |

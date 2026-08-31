@@ -20,9 +20,10 @@
 |---|---|---|---|
 | W1 | 7/10–7/19 | 中学復習+文法コア | 中学英語はノート化済みなので**確認テスト中心**で穴だけ潰す([curriculum/01](curriculum/01-junior-review/00-overview.md))。並行して品詞・文型・一致([curriculum/02](curriculum/02-grammar-core/00-overview.md))を学習 |
 | W2–3 | 7/20–8/2 | 高校文法 | 関係詞→分詞→仮定法→比較応用→接続詞vs前置詞→語法([curriculum/03](curriculum/03-senior-grammar/00-overview.md))。各セクション learn → section-test → grade のサイクル |
-| W4–5 | 8/3–8/16 | Part5集中+Part6 | Part5タイプ別攻略(でる1000併用)、**模試を週2回**。Part6の文挿入・文脈問題([curriculum/04](curriculum/04-toeic-reading/00-overview.md)) |
+| W4–5 | 8/3–8/16 | Part5集中+Part6 | Part5タイプ別攻略(でる1000併用)、**模試を週2回**。Part6の文挿入・文脈問題([curriculum/04](curriculum/04-toeic-reading/00-overview.md))。並行して前置詞コア・句動詞・語法・つなぎ言葉・ビジネス定型([curriculum/05](curriculum/05-basics-plus/00-overview.md))を2〜3日に1セクション |
 | W6–7 | 8/17–8/30 | Part7+通し模試 | 速読戦略・設問タイプ別。Part5/6/7通し模試で時間配分練習 |
 | W8 | 8/31–9/4 | 総仕上げ | weak-pointsベースの復習テスト(`/review-test`)のみ。**新規学習はしない** |
+| 試験後 | 9/6– | 任意 | 高度・ネイティブレベル([curriculum/06](curriculum/06-advanced-native/00-overview.md))。試験対策ではなく英語力の上積み。**全範囲テスト対象外** |
 
 ## 読み進める順番(迷ったらここ)
 
@@ -31,9 +32,10 @@
 0. **最初に一度**: [文法用語の超入門](curriculum/00-glossary.md)の最初の2表(品詞・文の要素)を眺める。教材中の用語に詰まったら都度ここに戻る
 1. **W1**: [02 文法コア](curriculum/02-grammar-core/00-overview.md)の教材を `01-parts-of-speech` → `05-articles-countability` の順に「読む→テスト→採点」。並行して [01 中学復習](curriculum/01-junior-review/00-overview.md)は**教材を読まずいきなりテスト**(`01-sentence-basics` → `08-relative-basics` の順)、間違えたときだけ教材とnotesを見る
 2. **W2–3**: [03 高校文法](curriculum/03-senior-grammar/00-overview.md)を `01-relatives` → `07-inversion-emphasis` の順に「読む→テスト→採点」。仮定法(03)は保留中の弱点なので時間をかけてよい
-3. **W4–5**: [04 TOEIC Reading](curriculum/04-toeic-reading/00-overview.md)の `01-part5-strategy` と `02-part6-strategy` を読み、あとは「Part5の模試作って」→採点の反復(週2回)+でる1000
+3. **W4–5**: [04 TOEIC Reading](curriculum/04-toeic-reading/00-overview.md)の `01-part5-strategy` と `02-part6-strategy` を読み、あとは「Part5の模試作って」→採点の反復(週2回)+でる1000。並行して [05 基礎+α](curriculum/05-basics-plus/00-overview.md)を `01-preposition-core-images` → `05-business-phrases` の順に「読む→テスト→採点」(2〜3日に1セクション)
 4. **W6–7**: `03-part7-strategy` を読み、Part7模試→フルセット模試で時間配分の練習
 5. **W8**: 新規学習なし。「弱点復習」だけを回す
+6. **試験後(任意)**: [06 高度・ネイティブレベル](curriculum/06-advanced-native/00-overview.md)。全範囲テスト対象外なので、テストは「情報構造のテスト作って」のようにセクション名で指定する
 
 ## 学習ステップ(元の学習スケジュールより)
 
@@ -41,6 +43,8 @@
 - [ ] 基礎文法を一通り → curriculum/02
 - [ ] 高校英語を一通り(どんなことするっけ系) (With Claude) → curriculum/03
 - [ ] TOEICのReading Part対策 → curriculum/04
+- [ ] 基礎+α(前置詞コア・句動詞・語法・談話標識・ビジネス定型) → curriculum/05
+- [ ] (試験後・任意)高度・ネイティブレベル → curriculum/06
 - [ ] 公式サンプル問題を一度解いて「L/Rどちらが弱いか」「時間が足りないか」を確認する
 
 ## 併用教材(このリポジトリの対象外・分担)

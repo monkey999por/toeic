@@ -18,7 +18,7 @@ TOEICリーディングに特化した、AIと対話しながら学習するた�
 | `notes/` | Notionから取り込んだユーザーの学習メモ。**ユーザー資産のため編集禁止、参照のみ** |
 | `docs/` | 元の要件メモ、TOEIC LR試験構成 |
 | `tests/mock/` | TOEIC模試(mock-testスキルが生成) |
-| `tests/section/` | セクション別テスト・復習テスト(section-test / review-testスキルが生成) |
+| `tests/section/` | セクション別・全範囲・ルール・復習テスト(section-test / rule-test / review-testスキルが生成) |
 | `progress/progress.md` | セクション進捗+テスト履歴(grade / learnスキルが自動更新) |
 | `progress/weak-points.md` | 弱点タグの蓄積(gradeスキルが自動更新) |
 
@@ -27,11 +27,12 @@ TOEICリーディングに特化した、AIと対話しながら学習するた�
 ```text
 ユーザーが curriculum/ の教材を読む(全セクション生成済み)
         │  (わからなければ /learn で深掘り・再生成)
-/section-test <セクション> ──→ tests/section/ にテスト生成
+/section-test <セクション|全範囲> ──→ tests/section/ にテスト生成
+/rule-test <セクション|全範囲> ──→ 文法ルール自体の理解を問うテスト生成
         │
 ユーザーがファイルの「解答: 」欄に記入
         │
-/grade ──→ 採点結果をテスト末尾に追記 + progress/weak-points 更新
+/grade ──→ 採点結果をインライン追記 + progress/weak-points 更新
         │
 /review-test ──→ 弱点タグから復習テスト生成
 /mock-test ──→ TOEIC本番形式の模試生成(Part5/6/7)
@@ -40,7 +41,8 @@ TOEICリーディングに特化した、AIと対話しながら学習するた�
 | スキル | 起動例 |
 |---|---|
 | mock-test | 「Part5の模試作って」「模試30問」 |
-| section-test | 「関係詞のテスト作って」 |
+| section-test | 「関係詞のテスト作って」。「全範囲テスト」でカリキュラム横断 |
+| rule-test | 「ルールのテスト作って」「関係詞のルールテスト」 |
 | grade | 「採点して」「答え合わせ」 |
 | learn | 「仮定法をもっと詳しく」「品詞の教材を作り直して」 |
 | review-test | 「弱点復習」「復習テスト作って」 |
@@ -73,6 +75,8 @@ TOEICリーディングに特化した、AIと対話しながら学習するた�
 
 ## 不変ルール
 
+- **採点のたびに進捗を必ず更新する(スキップ禁止)**: `progress/progress.md` のテスト履歴と `progress/weak-points.md` は毎回、セクションテストならセクション進捗の行(学習/テスト回数/最新スコア)も更新する(全範囲・ルールテストはセクション行を更新しない)。再採点時も同様
+- `curriculum/06-advanced-native` は**試験後の任意領域**: 全範囲テスト・全範囲ルールテストの対象外(セクション名の明示指定時のみ出題)
 - `notes/` は編集禁止(ユーザーの資産)
 - テストは何度でも再生成可。ただし既存テストファイルの問題部分は変更しない(履歴として残す)
 - `.answers.md` はユーザーは開かない運用(ネタバレ防止)。採点時のみスキルが参照
